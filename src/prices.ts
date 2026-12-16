@@ -20,6 +20,6 @@ export function fetchPrice(productId: string): Promise<number> {
 }
 
 export async function getPriceLabel(productId: string): Promise<string> {
-  const price = fetchPrice(productId);
+  const price = await fetchPrice(productId);
   return `EGP ${price}`;
 }
