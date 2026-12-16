@@ -1,0 +1,18 @@
+{
+  "name": "qa-utils-broken",
+  "version": "1.0.0",
+  "description": "Checkout utility library for the online electronics store (Assignment 6 starter)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "vitest run",
+    "demo": "tsx src/demo.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "vitest": "^3.2.4"
+  }
+}
