@@ -32,4 +32,4 @@ The repository started with 8 passing smoke tests. Running `npm run demo` and th
 
 ## VS Code debugger evidence
 
-The code and test runs above reproduce the defects. A VS Code debugger session has not yet been recorded, so the debugger portion of the assignment remains to be completed in VS Code. Open the project, set a breakpoint in `src/prices.ts` on the line that reads `fetchPrice`, run the `Debug demo` launch configuration, and inspect `price` in Variables or Watch. It should be a Promise before the fix. Record the actual breakpoint line and observed value here after the session; do not treat this note as evidence that the debugger was already used.
+The `Debug demo` configuration was run in VS Code. A breakpoint paused in `fetchPrice` at `src/prices.ts:10`; the Variables panel showed `productId = 'P-100'`, and the Call Stack showed `getPriceLabel` calling `fetchPrice`. This confirms the product identifier reaches the asynchronous price service. The starter demo's `EGP [object Promise]` output exposed the formatting defect; the fix awaits the service result. See `evidence/debugger.png` for the genuine debugger capture.
