@@ -1,0 +1,2 @@
+Repository link: PENDING — create the public GitHub repository and push `main` and `fix/coupon-bulk-price-label`.
+Pull request link: PENDING — open a PR into `main`, obtain another person's review, respond to any comments, then merge.
